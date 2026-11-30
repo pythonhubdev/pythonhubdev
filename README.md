@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [emilnator/orbit](https://github.com/emilnator/orbit)
-2. ⭐ Starred [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript)
-3. ⭐ Starred [loro-dev/loro](https://github.com/loro-dev/loro)
-4. ⭐ Starred [freya-rs/freya](https://github.com/freya-rs/freya)
-5. ⭐ Starred [samchon/typia](https://github.com/samchon/typia)
+1. ⭐ Starred [anomalyco/crypt](https://github.com/anomalyco/crypt)
+2. ⭐ Starred [emilnator/orbit](https://github.com/emilnator/orbit)
+3. ⭐ Starred [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript)
+4. ⭐ Starred [loro-dev/loro](https://github.com/loro-dev/loro)
+5. ⭐ Starred [freya-rs/freya](https://github.com/freya-rs/freya)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
