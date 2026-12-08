@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [voxloom/.github](https://github.com/voxloom/.github)
-2. ⭐ Starred [anomalyco/crypt](https://github.com/anomalyco/crypt)
-3. ⭐ Starred [emilnator/orbit](https://github.com/emilnator/orbit)
-4. ⭐ Starred [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript)
-5. ⭐ Starred [loro-dev/loro](https://github.com/loro-dev/loro)
+1. ⭐ Starred [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
+2. ⭐ Starred [obselate/goo](https://github.com/obselate/goo)
+3. ⬆️ Pushed undefined commit(s) to [voxloom/.github](https://github.com/voxloom/.github)
+4. ⭐ Starred [anomalyco/crypt](https://github.com/anomalyco/crypt)
+5. ⭐ Starred [emilnator/orbit](https://github.com/emilnator/orbit)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
