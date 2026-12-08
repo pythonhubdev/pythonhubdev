@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
-2. ⭐ Starred [obselate/goo](https://github.com/obselate/goo)
-3. ⬆️ Pushed undefined commit(s) to [voxloom/.github](https://github.com/voxloom/.github)
-4. ⭐ Starred [anomalyco/crypt](https://github.com/anomalyco/crypt)
-5. ⭐ Starred [emilnator/orbit](https://github.com/emilnator/orbit)
+1. ⭐ Starred [sureshdsk/finn-lens](https://github.com/sureshdsk/finn-lens)
+2. ⭐ Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
+3. ⭐ Starred [longbridge/nsh](https://github.com/longbridge/nsh)
+4. ⭐ Starred [iduuck/systomic](https://github.com/iduuck/systomic)
+5. ⭐ Starred [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
