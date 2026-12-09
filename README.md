@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [sureshdsk/finn-lens](https://github.com/sureshdsk/finn-lens)
-2. ⭐ Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
-3. ⭐ Starred [longbridge/nsh](https://github.com/longbridge/nsh)
-4. ⭐ Starred [iduuck/systomic](https://github.com/iduuck/systomic)
-5. ⭐ Starred [Ataraxy-Labs/flint](https://github.com/Ataraxy-Labs/flint)
+1. ⭐ Starred [onejs/one](https://github.com/onejs/one)
+2. ⭐ Starred [sureshdsk/finn-lens](https://github.com/sureshdsk/finn-lens)
+3. ⭐ Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
+4. ⭐ Starred [longbridge/nsh](https://github.com/longbridge/nsh)
+5. ⭐ Starred [iduuck/systomic](https://github.com/iduuck/systomic)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
