@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
-2. ⭐ Starred [onejs/one](https://github.com/onejs/one)
-3. ⭐ Starred [sureshdsk/finn-lens](https://github.com/sureshdsk/finn-lens)
-4. ⭐ Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
-5. ⭐ Starred [longbridge/nsh](https://github.com/longbridge/nsh)
+1. ⭐ Starred [PerryTS/perry](https://github.com/PerryTS/perry)
+2. ⭐ Starred [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
+3. ⭐ Starred [onejs/one](https://github.com/onejs/one)
+4. ⭐ Starred [sureshdsk/finn-lens](https://github.com/sureshdsk/finn-lens)
+5. ⭐ Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
