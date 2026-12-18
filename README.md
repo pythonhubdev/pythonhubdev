@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [justrach/firelang](https://github.com/justrach/firelang)
-2. ⭐ Starred [starc007/dotsafe](https://github.com/starc007/dotsafe)
-3. ⭐ Starred [PerryTS/perry](https://github.com/PerryTS/perry)
-4. ⭐ Starred [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
-5. ⭐ Starred [onejs/one](https://github.com/onejs/one)
+1. ⭐ Starred [arxdeus/xcross](https://github.com/arxdeus/xcross)
+2. ⭐ Starred [justrach/firelang](https://github.com/justrach/firelang)
+3. ⭐ Starred [starc007/dotsafe](https://github.com/starc007/dotsafe)
+4. ⭐ Starred [PerryTS/perry](https://github.com/PerryTS/perry)
+5. ⭐ Starred [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
