@@ -86,11 +86,11 @@
 ### ⚒️ Latest GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [anomalyco/blood](https://github.com/anomalyco/blood)
-2. ⭐ Starred [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
-3. ⭐ Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
-4. ⭐ Starred [arxdeus/xcross](https://github.com/arxdeus/xcross)
-5. ⭐ Starred [justrach/firelang](https://github.com/justrach/firelang)
+1. ⭐ Starred [pontusab/hyper](https://github.com/pontusab/hyper)
+2. ⭐ Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+3. ⭐ Starred [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes)
+4. ⭐ Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+5. ⭐ Starred [arxdeus/xcross](https://github.com/arxdeus/xcross)
 <!--RECENT_ACTIVITY:end-->
 
 <br>
