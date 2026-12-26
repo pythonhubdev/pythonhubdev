@@ -1,89 +1,98 @@
 <!-- Title: Start -->
 
 <h1 align="center">
-  Welcome to Vetrichelvan's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Wave! Giphy">
+  Hi, I'm Vetrichelvan 👋
 </h1>
-
-
+<p align="center">
+  <strong>Full-stack Software Engineer · Voice AI · Real-time Systems · Backend Architecture</strong>
+</p>
 
 <!-- Title: End -->
 
 <!-- Social Badges: Start -->
 <p align="center">
-<a href="https://twitter.com/pythonhubdev" align="center">
-  <img alt="Twitter Follow" align="center" src="https://img.shields.io/twitter/follow/pythonhubdev?color=blue&label=Follow&logo=twitter&style=for-the-badge">
-</a>
-<a href="https://github.com/pythonhubdev" align="center">
-  <img alt="GitHub followers" align="center" src="https://img.shields.io/github/followers/pythonhubdev?logo=github&style=for-the-badge">
-</a>
-<a href="https://linkedin.com/in/vetrichelvan" align="center">
-  <img alt="LinkedIn Follow" align="center" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="https://www.fiverr.com/pythonhub" align="center">
-  <img alt="LinkedIn Follow" align="center" src="https://img.shields.io/badge/fiverr-%1DBF73.svg?&style=for-the-badge&logo=fiverr&logoColor=white">
-</a>
+  <a href="https://pythonhubdev.tech">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-pythonhubdev.tech-1f6feb?style=for-the-badge">
+  </a>
+  <a href="https://github.com/pythonhubdev">
+    <img alt="GitHub followers" src="https://img.shields.io/github/followers/pythonhubdev?logo=github&style=for-the-badge">
+  </a>
+  <a href="https://linkedin.com/in/vetrichelvan">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:vetrichelvan@pythonhubdev.tech">
+    <img alt="Email" src="https://img.shields.io/badge/Email-Contact%20me-555555?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://www.fiverr.com/pythonhub">
+    <img alt="Fiverr" src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white">
+  </a>
 </p>
 <!-- Social Badges: End -->
 
-<p align="center"><a href="https://doloffer.com/friend/hop3luWY">🎁 Get Exclusive Deals on DolOffer</a></p>
-<p align="center">
-  <img src="assets/DolOffer.png" alt="DolOffer" width="600">
-</p>
-
 <!-- About: Start -->
 
-```yaml
-👋🏻 Hey, I'm Vetrichelvan
-  Full-Stack Developer | AI Enthusiast | Open-Source Advocate
+## About
 
-  I architect full-stack solutions with Python, Flutter, React, and cutting-edge frameworks like Litestar & FastAPI 🪄.
-  Currently diving deep into LLMs (OpenAI, Claude, Gemini) and building AI-powered applications.
-  Obsessed with clean code, scalable systems, and bridging the gap between ideas and execution.
+I'm a full-stack software engineer based in Chennai, India, building real-time Voice AI, scalable backends, and production-ready web and mobile products. I enjoy owning a problem end to end—from system design and data models to APIs, interfaces, and delivery.
 
-💼 What I'm Up To:
-  - Building Quantivio: An open-source hub for developers to collaborate on various projects
-  - AI/ML: Experimenting with LLMs, prompt engineering, and AI integration
-  - Open-Source: Contributor to FAAG + PyNotion (Python SDK) + Framework Benchmarks
-  - Testing: Advanced pytest implementations and test-driven development
-  - Fuel: ☕️ Cold brew + 🎧 Lo-fi beats
-  - Recharge: Cricket 🏏 + retro gaming
+I'm currently **Founder & CTO at [VoxLoom](https://voxloom.in)**, building an enterprise Voice AI platform on an in-house architecture. I'm also building **Saldoa**, a personal finance product that turns a user's accounts and spending into a clearer picture.
 
-  🚀 Let's Build the AI-Powered Future
-```
+## Selected Work
+
+- **[VoxLoom](https://pythonhubdev.tech/work/voxloom)** — Founder & CTO · Nov 2025–present
+  Built the platform core: a TypeScript and Elysia.js backend, real-time WebSocket services, SurrealDB data model, TanStack Start apps, and automated delivery with GitHub Actions and Pulumi.
+
+- **[Saldoa](https://saldoa.voxloom.in)** — Founder · 2026
+  A personal finance OS bringing accounts, cards, investments, loans, and purchases into one view, with plain-language explanations of what changed.
+
+- **[Zudu AI](https://pythonhubdev.tech/work/zudu-ai)** — Freelance Full-stack Engineer · Mar–May 2025
+  Built real-time speech-to-speech calling with OpenAI Realtime, Twilio, Plivo, LiveKit, Pipecat, and FastAPI. Reached about **90% transcription-to-response accuracy** on live calls and delivered roughly **70% of the core server in 2–3 weeks**.
+
+- **[CoFrame](https://pythonhubdev.tech/work/coframe)** — Contract Software Engineer · May–Aug 2025
+  Integrated Stytch authentication, automated organization provisioning across Stytch and MongoDB, formalized service-level permissions, and cut type-check latency by **70%** in a proof of concept.
+
+- **[Salv AI](https://pythonhubdev.tech/work/salv-ai)** — Contract Full-stack Engineer · Sep 2024–Jan 2025
+  Modularized a FastAPI monolith, shipped real-time call transcription and a redesigned UI, reduced CI time by **15%**, and established **40% test coverage** across critical modules.
+
+Earlier, I worked on Airbyte pipelines and connectors at **Lyric**, and IoT, CRM, and data-migration systems at **Tekion**.
+[See my full experience and more projects →](https://pythonhubdev.tech/#experience)
+
+I’ve also built apps, APIs, and data tools for independent clients since 2020.
+
+## What I Build
+
+- **Voice AI and real-time systems:** speech-to-speech, telephony, WebRTC/WebSockets, and call automation.
+- **Backend and platform architecture:** APIs, data models, authentication, CI/CD, and infrastructure.
+- **Web and mobile products:** complete product builds with React, TanStack Start, Flutter, and Python.
+- **Technical leadership:** architecture, roadmap, codebase reviews, testing, and delivery practices.
 
 <!-- About: End -->
 
 <!-- Stack: Start -->
+## Tech Stack
 
-# Tech Stack 🧑🏻‍💻
-
-| **Preprocessor and Markup**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | **Programming Languages**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Website](https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white) ![Website](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Website](https://img.shields.io/badge/markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)                                                                                                                                                                                                                                                                                                                                                       | ![Website](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Website](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Website](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)                                                                                                                                                                                                                                           |
-| **Frameworks and Libraries**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | **AI/ML & Testing**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ![Website](https://img.shields.io/badge/Flutter-02569B.svg?&style=for-the-badge&logo=Flutter&logoColor=white) ![Website](https://img.shields.io/badge/Litestar-202235?style=for-the-badge&logo=litestar&logoColor=yellow) ![Website](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Website](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Website](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Website](https://img.shields.io/badge/Apache%20Airflow%20-%23017CEE.svg?&style=for-the-badge&logo=Apache-Airflow&logoColor=white) | ![Website](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Website](https://img.shields.io/badge/Claude-FF6B00?style=for-the-badge&logo=anthropic&logoColor=white) ![Website](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white) ![Website](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Website](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) |
-| **Hosting**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | **Design**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)                                                                                                                                                                                                                                                                                                                                                        | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| **Tools and Platforms**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | **Version Control**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ![Website](https://img.shields.io/badge/Linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black) ![Website](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Website](https://img.shields.io/badge/AWS%20EC2-%23232F3E.svg?&style=for-the-badge&logo=amazon-aws&logoColor=white) ![Website](https://img.shields.io/badge/AWS%20Lambda-%23232F3E.svg?&style=for-the-badge&logo=amazon-aws&logoColor=white)                                                                                                                                                                                                                  | ![Website](https://img.shields.io/badge/GIT-%23F05032.svg?&style=for-the-badge&logo=git&logoColor=white) ![Website](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Website](https://img.shields.io/badge/Codecov-F01F7A?style=for-the-badge&logo=Codecov&logoColor=white)                                                                                                                                                                                                                           |
-
+- **Languages:** Python, TypeScript, JavaScript, Dart, SQL
+- **Backend:** FastAPI, Litestar, Elysia.js, Flask, Node.js, Pydantic
+- **Frontend & mobile:** React, TanStack Start, Flutter, Angular, Streamlit
+- **Voice AI & real time:** OpenAI Realtime, LiveKit, Pipecat, Twilio, Plivo, Deepgram, Cartesia, Azure Speech, WebRTC, WebSockets
+- **Data & integrations:** SurrealDB, PostgreSQL, MongoDB, MariaDB, Azure Cosmos DB, Airbyte, Apache Airflow
+- **Cloud & delivery:** Google Cloud, AWS, Azure, Docker, GitHub Actions, Pulumi
+- **Quality & auth:** pytest, unittest, Ruff, Pyright, Stytch, Better Auth, Firebase, AWS Cognito
 <!-- Stack: End -->
 
+## Education
+
+- **B.Tech**, Sri Manakula Vinayagar Engineering College · 2017–2021 · GPA 8.0
+- **The Complete SQL Bootcamp**, Udemy · Feb 2025
+
 <!-- Stats: Start -->
+## GitHub Stats 📊
 
-## Github Stats 📊
-
-| Github Streaks🔥                                                                                | GitHub Stats 📊                                                                                                         | Used Languages 🚀                                                                                                                                                                |
-|-------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| GitHub Streak 🔥 | GitHub Stats 📊 | Top Languages 🚀 |
+|---|---|---|
 | ![](https://pythonhubdev-streak-stats.vercel.app?user=pythonhubdev&theme=dark&hide_border=true) | ![](https://pythonhubdev-stats.vercel.app/api/wakatime?username=Vetrichelvan&hide_border=true&theme=dark&langs_count=5) | ![](https://pythonhubdev-stats.vercel.app/api/top-langs/?username=pythonhubdev&layout=compact&theme=dark&hide_border=true&bg_color=151515&langs_count=8&hide=jupyter%20notebook) |
 
----
-<!--  -->
-
-<h1 style="margin-top:20px;">Activities 🏋🏻</h1>
-
-### ⚒️ Latest GitHub Activity
+## GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [pingdotgg/t3os](https://github.com/pingdotgg/t3os)
@@ -93,9 +102,11 @@
 5. ⭐ Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
 <!--RECENT_ACTIVITY:end-->
 
-<br>
+[![Vetrichelvan's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pythonhubdev&theme=github&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-[![Vetrichelvan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pythonhubdev&theme=github&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+---
 
-
-
+<p align="center">
+  Building something involving Voice AI, backend architecture, or a new product?
+  <a href="https://pythonhubdev.tech/#contact">Let's talk.</a>
+</p>
