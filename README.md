@@ -96,10 +96,10 @@ I’ve also built apps, APIs, and data tools for independent clients since 2020.
 
 <!--RECENT_ACTIVITY:start-->
 1. 🤝 Became collaborator on [jalenraj-svg/tamil-nadu-data-watch](https://github.com/jalenraj-svg/tamil-nadu-data-watch)
-2. ⬆️ Pushed undefined commit(s) to [pythonhubdev/saldoa-mobile-bench](https://github.com/pythonhubdev/saldoa-mobile-bench)
-3. ⬆️ Pushed undefined commit(s) to [pythonhubdev/saldoa-mobile-bench](https://github.com/pythonhubdev/saldoa-mobile-bench)
-4. ⬆️ Pushed undefined commit(s) to [pythonhubdev/saldoa-mobile-bench](https://github.com/pythonhubdev/saldoa-mobile-bench)
-5. ⬆️ Pushed undefined commit(s) to [pythonhubdev/saldoa-mobile-bench](https://github.com/pythonhubdev/saldoa-mobile-bench)
+2. ⬆️ Pushed undefined commit(s) to [Saldoa/saldoa-mobile-bench](https://github.com/Saldoa/saldoa-mobile-bench)
+3. ⬆️ Pushed undefined commit(s) to [Saldoa/saldoa-mobile-bench](https://github.com/Saldoa/saldoa-mobile-bench)
+4. ⬆️ Pushed undefined commit(s) to [Saldoa/saldoa-mobile-bench](https://github.com/Saldoa/saldoa-mobile-bench)
+5. ⬆️ Pushed undefined commit(s) to [Saldoa/saldoa-mobile-bench](https://github.com/Saldoa/saldoa-mobile-bench)
 <!--RECENT_ACTIVITY:end-->
 
 [![Vetrichelvan's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pythonhubdev&theme=github&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
